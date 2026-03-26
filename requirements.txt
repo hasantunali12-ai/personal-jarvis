@@ -1,0 +1,6 @@
+ollama
+chromadb
+psutil
+spacy
+nltk
+# Add other required packages here as needed
